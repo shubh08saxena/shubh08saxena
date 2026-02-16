@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently A Student<br>🌱 I’m currently learning Languages <br>💬 Ask me about<br>⚡ Fun fact
+🔭 I’m currently A Student<br>🌱 I’m currently learning Languages
 
 
 ## 🌐 Socials:
